@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "type": "static",
+      "label": "Example Job Portal",
+      "url": "https://example.com"
+    },
+    {
+      "type": "static",
+      "label": "Government Portals",
+      "file": "/data/importantlinks.json"
+    }
+  ]
+}

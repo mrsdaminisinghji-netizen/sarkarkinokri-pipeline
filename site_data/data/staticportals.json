@@ -1,0 +1,8 @@
+[
+  {
+    "id": "example_portal",
+    "name": "Example Job Portal",
+    "url": "https://example.com",
+    "description": "A dummy job portal for testing."
+  }
+]

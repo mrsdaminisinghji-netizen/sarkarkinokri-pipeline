@@ -1,0 +1,113 @@
+
+{
+  "sources": [
+    {
+      "id": "pib_rss",
+      "type": "rss",
+      "name": "PIB",
+      "url": "https://pib.gov.in/rss.aspx"
+    },
+    {
+      "id": "careerindia_rss",
+      "type": "rss",
+      "name": "CareerIndia",
+      "url": "https://www.careerindia.com/rss/"
+    },
+    {
+      "id": "govtjobsdiary_rss",
+      "type": "rss",
+      "name": "GovtJobsDiary",
+      "url": "https://www.govtjobsdiary.com/feed/"
+    },
+    {
+      "id": "indiajoblive_rss",
+      "type": "rss",
+      "name": "IndiaJobLive",
+      "url": "https://www.indiajoblive.com/feed/"
+    },
+    {
+      "id": "govtjobs_co_rss",
+      "type": "rss",
+      "name": "GovtJobs.co.in",
+      "url": "https://www.govtjobs.co.in/feed/"
+    },
+    {
+      "id": "careersingov_rss",
+      "type": "rss",
+      "name": "CareersInGovernment",
+      "url": "https://www.careersingovernment.com/tools/blog/feed/"
+    },
+    {
+      "id": "ssc_portal",
+      "type": "portal",
+      "name": "SSC",
+      "url": "https://ssc.gov.in"
+    },
+    {
+      "id": "upsc_portal",
+      "type": "portal",
+      "name": "UPSC",
+      "url": "https://www.upsc.gov.in"
+    },
+    {
+      "id": "ibps_portal",
+      "type": "portal",
+      "name": "IBPS",
+      "url": "https://www.ibps.in"
+    },
+    {
+      "id": "rrb_portal",
+      "type": "portal",
+      "name": "RRB Chandigarh",
+      "url": "https://www.rrbcdg.gov.in/employment-notices.php"
+    },
+    {
+      "id": "sarkariresult",
+      "type": "portal",
+      "name": "Sarkari Result",
+      "url": "https://www.sarkariresult.com"
+    },
+    {
+      "id": "freejobalert",
+      "type": "portal",
+      "name": "FreeJobAlert",
+      "url": "https://www.freejobalert.com"
+    },
+    {
+      "id": "haryanajobs",
+      "type": "portal",
+      "name": "HaryanaJobs",
+      "url": "https://haryanajobs.in"
+    },
+    {
+      "id": "rrb_chandigarh_rss",
+      "type": "rss",
+      "name": "RRB Chandigarh Updates (Example RSS)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/91316884.cms"
+    },
+    {
+      "id": "sample_pdf",
+      "type": "pdf",
+      "name": "Sample PDF Notification",
+      "url": "https://www.up.nic.in/upbhulekh/OnlineVerification/Sample_Report.pdf"
+    },
+    {
+      "id": "new_pdf_test",
+      "type": "pdf",
+      "name": "New PDF Test Document",
+      "url": "https://www.mts.edu/wp-content/uploads/2023/04/Sample-PDF-File.pdf"
+    },
+    {
+      "id": "nptel_portal",
+      "type": "portal",
+      "name": "NPTEL",
+      "url": "https://nptel.ac.in/"
+    },
+    {
+      "id": "doe_rss",
+      "type": "rss",
+      "name": "Department of Education RSS",
+      "url": "https://www.ed.gov/feed"
+    }
+  ]
+}
